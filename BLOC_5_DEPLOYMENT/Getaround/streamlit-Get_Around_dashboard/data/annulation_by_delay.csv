@@ -1,0 +1,33 @@
+<<<<<<< HEAD
+delay_group,checkin_type_canceled,nb_annulations
+≤0,connect,66
+≤0,mobile,34
+1-15 min,connect,4
+1-15 min,mobile,13
+15-30 min,connect,9
+15-30 min,mobile,8
+30-60 min,connect,14
+30-60 min,mobile,7
+1-2 h,connect,11
+1-2 h,mobile,9
+2-4 h,connect,8
+2-4 h,mobile,7
+>4 h,connect,9
+>4 h,mobile,7
+=======
+delay_group,checkin_type_canceled,nb_annulations
+≤0,connect,66
+≤0,mobile,34
+1-15 min,connect,4
+1-15 min,mobile,13
+15-30 min,connect,9
+15-30 min,mobile,8
+30-60 min,connect,14
+30-60 min,mobile,7
+1-2 h,connect,11
+1-2 h,mobile,9
+2-4 h,connect,8
+2-4 h,mobile,7
+>4 h,connect,9
+>4 h,mobile,7
+>>>>>>> b7425f4 (Global Change)
